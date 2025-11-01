@@ -1,0 +1,16 @@
+backend/
+├── api/
+│   ├── endpoints/
+│   │   ├── produccion.py
+│   │   ├── problemas.py
+│   │   ├── prediccion.py
+│   │   └── websocket.py
+│   └── routes.py
+├── core/
+│   ├── config.py
+│   └── logger.py
+├── db/
+│   └── mongo.py
+├── models/
+│   └── producto.py
+├── main.py

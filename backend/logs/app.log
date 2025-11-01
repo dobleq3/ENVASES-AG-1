@@ -1,0 +1,12 @@
+[2025-11-01 15:35:49] [ERROR] [produccion_logger] Error al conectar con MongoDB Atlas: localhost:27017: [Errno 111] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 690628d04bb7b8b3bfda9050, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 111] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+[2025-11-01 15:38:35] [INFO] [produccion_logger] Conectado a MongoDB Atlas: mongodb+srv://user_mongo:dobleq3@cluster0.sj5du.mongodb.net/?retryWrites=true&w=majority
+[2025-11-01 15:38:37] [INFO] [produccion_logger] Conectado a MongoDB Atlas: mongodb+srv://user_mongo:dobleq3@cluster0.sj5du.mongodb.net/?retryWrites=true&w=majority
+[2025-11-01 15:38:38] [INFO] [produccion_logger] Conectado a MongoDB Atlas: mongodb+srv://user_mongo:dobleq3@cluster0.sj5du.mongodb.net/?retryWrites=true&w=majority
+[2025-11-01 15:40:33] [INFO] [produccion_logger] Conectado a MongoDB Atlas:
+[2025-11-01 15:40:34] [INFO] [produccion_logger] Conectado a MongoDB Atlas:
+[2025-11-01 15:40:43] [INFO] [produccion_logger] Conectado a MongoDB Atlas: electronica
+[2025-11-01 15:40:44] [INFO] [produccion_logger] Conectado a MongoDB Atlas: electronica
+[2025-11-01 15:43:01] [INFO] [produccion_logger] Conectado a MongoDB Atlas: electronica
+[2025-11-01 15:43:02] [INFO] [produccion_logger] Conectado a MongoDB Atlas: electronica
+[2025-11-01 15:43:04] [INFO] [produccion_logger] Conectado a MongoDB Atlas: electronica
+[2025-11-01 15:43:06] [INFO] [produccion_logger] Conectado a MongoDB Atlas: electronica
